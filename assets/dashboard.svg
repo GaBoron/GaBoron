@@ -3,11 +3,11 @@
   <rect x="0" y="0" width="1440" height="880" fill="#fff2c8" rx="0" />
   <text x="48" y="97" fill="#31251c" font-size="78" font-weight="700">13</text>
   <text x="48" y="144" fill="#31251c" font-size="28" font-weight="400">获星项目</text>
-  <text x="408" y="97" fill="#31251c" font-size="78" font-weight="700">317</text>
+  <text x="408" y="97" fill="#31251c" font-size="78" font-weight="700">316</text>
   <text x="408" y="144" fill="#31251c" font-size="28" font-weight="400">非 Fork 仓库 Stars</text>
   <text x="768" y="97" fill="#31251c" font-size="78" font-weight="700">16</text>
   <text x="768" y="144" fill="#31251c" font-size="28" font-weight="400">关注者</text>
-  <text x="1128" y="97" fill="#31251c" font-size="78" font-weight="700">3,203</text>
+  <text x="1128" y="97" fill="#31251c" font-size="78" font-weight="700">3,234</text>
   <text x="1128" y="144" fill="#31251c" font-size="28" font-weight="400">近一年贡献</text>
   <rect x="48" y="187" width="1344" height="2" fill="#31251c" rx="0" />
   <text x="48" y="244" fill="#31251c" font-size="36" font-weight="700">贡献日历</text>
@@ -388,11 +388,11 @@
   <rect x="1356" y="384" width="19" height="19" fill="#dea047" rx="3" />
   <rect x="1356" y="408" width="19" height="19" fill="#854623" rx="3" />
   <rect x="1356" y="432" width="19" height="19" fill="#854623" rx="3" />
-  <rect x="1356" y="456" width="19" height="19" fill="#e9dfc4" rx="3" />
+  <rect x="1356" y="456" width="19" height="19" fill="#854623" rx="3" />
   <text x="48" y="352" fill="#31251c" font-size="19" font-weight="400">周一</text>
   <text x="48" y="400" fill="#31251c" font-size="19" font-weight="400">周三</text>
   <text x="48" y="448" fill="#31251c" font-size="19" font-weight="400">周五</text>
-  <text x="48" y="525" fill="#31251c" font-size="25" font-weight="400">活跃 157 天   ·   单日最高 1187 次</text>
+  <text x="48" y="525" fill="#31251c" font-size="25" font-weight="400">活跃 158 天   ·   单日最高 1187 次</text>
   <text x="1196" y="525" fill="#31251c" font-size="20" font-weight="400">少</text>
   <rect x="1227" y="508" width="18" height="18" fill="#e9dfc4" rx="3" />
   <rect x="1252" y="508" width="18" height="18" fill="#f3ca78" rx="3" />
@@ -406,8 +406,8 @@
   <rect x="550" y="642" width="145.0" height="17" fill="#ff682c" rx="0" />
   <text x="716" y="660" fill="#31251c" font-size="26" font-weight="700">90</text>
   <text x="48" y="707" fill="#31251c" textLength="150" lengthAdjust="spacingAndGlyphs" font-size="25" font-weight="400">SPW-island</text>
-  <rect x="550" y="689" width="109.55555555555556" height="17" fill="#ff682c" rx="0" />
-  <text x="716" y="707" fill="#31251c" font-size="26" font-weight="700">68</text>
+  <rect x="550" y="689" width="107.94444444444444" height="17" fill="#ff682c" rx="0" />
+  <text x="716" y="707" fill="#31251c" font-size="26" font-weight="700">67</text>
   <text x="48" y="754" fill="#31251c" textLength="150" lengthAdjust="spacingAndGlyphs" font-size="25" font-weight="400">SPW-Lyrics</text>
   <rect x="550" y="736" width="82.16666666666667" height="17" fill="#ff682c" rx="0" />
   <text x="716" y="754" fill="#31251c" font-size="26" font-weight="700">51</text>
@@ -415,23 +415,23 @@
   <rect x="550" y="783" width="77.33333333333333" height="17" fill="#ff682c" rx="0" />
   <text x="716" y="801" fill="#31251c" font-size="26" font-weight="700">48</text>
   <text x="838" y="603" fill="#31251c" font-size="32" font-weight="700">近一年贡献构成</text>
-  <rect x="838" y="629" width="433.25881985638466" height="16" fill="#c0531e" rx="0" />
+  <rect x="838" y="629" width="433.543599257885" height="16" fill="#c0531e" rx="0" />
   <rect x="838" y="682" width="13" height="13" fill="#c0531e" rx="0" />
   <text x="860" y="697" fill="#31251c" font-size="23" font-weight="400">代码提交</text>
-  <text x="992" y="697" fill="#31251c" font-size="24" font-weight="700">2,514</text>
-  <rect x="1271.2588198563847" y="629" width="71.52044957852014" height="16" fill="#f19a39" rx="0" />
+  <text x="992" y="697" fill="#31251c" font-size="24" font-weight="700">2,540</text>
+  <rect x="1271.543599257885" y="629" width="71.34693877551021" height="16" fill="#f19a39" rx="0" />
   <rect x="1114" y="682" width="13" height="13" fill="#f19a39" rx="0" />
   <text x="1136" y="697" fill="#31251c" font-size="23" font-weight="400">代码审查</text>
-  <text x="1268" y="697" fill="#31251c" font-size="24" font-weight="700">415</text>
-  <rect x="1342.7792694349048" y="629" width="35.84639400561973" height="16" fill="#e8bf46" rx="0" />
+  <text x="1268" y="697" fill="#31251c" font-size="24" font-weight="700">418</text>
+  <rect x="1342.8905380333952" y="629" width="35.673469387755105" height="16" fill="#e8bf46" rx="0" />
   <rect x="838" y="729" width="13" height="13" fill="#e8bf46" rx="0" />
   <text x="860" y="744" fill="#31251c" font-size="23" font-weight="400">发起 Issue</text>
-  <text x="992" y="744" fill="#31251c" font-size="24" font-weight="700">208</text>
-  <rect x="1378.6256634405245" y="629" width="7.927567905088979" height="16" fill="#92664b" rx="0" />
+  <text x="992" y="744" fill="#31251c" font-size="24" font-weight="700">209</text>
+  <rect x="1378.56400742115" y="629" width="8.02226345083488" height="16" fill="#92664b" rx="0" />
   <rect x="1114" y="729" width="13" height="13" fill="#92664b" rx="0" />
   <text x="1136" y="744" fill="#31251c" font-size="23" font-weight="400">发起 PR</text>
-  <text x="1268" y="744" fill="#31251c" font-size="24" font-weight="700">46</text>
-  <rect x="1386.5532313456133" y="629" width="3.4467686543865126" height="16" fill="#503b31" rx="0" />
+  <text x="1268" y="744" fill="#31251c" font-size="24" font-weight="700">47</text>
+  <rect x="1386.586270871985" y="629" width="3.4137291280148423" height="16" fill="#503b31" rx="0" />
   <rect x="838" y="776" width="13" height="13" fill="#503b31" rx="0" />
   <text x="860" y="791" fill="#31251c" font-size="23" font-weight="400">创建仓库</text>
   <text x="992" y="791" fill="#31251c" font-size="24" font-weight="700">20</text>
