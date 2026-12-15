@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="1580" viewBox="0 0 800 1580" role="img" font-family="Arial, Microsoft YaHei, sans-serif">
-  <title>GaBoron 的 GitHub 数据，截至 2026-12-14</title>
+  <title>GaBoron 的 GitHub 数据，截至 2026-12-16</title>
   <rect x="0" y="0" width="800" height="1580" fill="#fff2c8" rx="0" />
   <text x="48" y="97" fill="#31251c" font-size="78" font-weight="700">13</text>
   <text x="48" y="144" fill="#31251c" font-size="28" font-weight="400">获星项目</text>
@@ -7,13 +7,11 @@
   <text x="448" y="144" fill="#31251c" font-size="28" font-weight="400">非 Fork 仓库 Stars</text>
   <text x="48" y="250" fill="#31251c" font-size="78" font-weight="700">16</text>
   <text x="48" y="297" fill="#31251c" font-size="28" font-weight="400">关注者</text>
-  <text x="448" y="250" fill="#31251c" font-size="78" font-weight="700">3,306</text>
+  <text x="448" y="250" fill="#31251c" font-size="78" font-weight="700">3,402</text>
   <text x="448" y="297" fill="#31251c" font-size="28" font-weight="400">近一年贡献</text>
   <rect x="48" y="335" width="704" height="2" fill="#31251c" rx="0" />
   <text x="48" y="392" fill="#31251c" font-size="36" font-weight="700">贡献日历</text>
-  <text x="752" y="390" fill="#31251c" text-anchor="end" font-size="25" font-weight="400">2025-12-15 — 2026-12-14</text>
-  <rect x="108" y="484" width="19" height="19" fill="#e9dfc4" rx="3" />
-  <rect x="108" y="508" width="19" height="19" fill="#e9dfc4" rx="3" />
+  <text x="752" y="390" fill="#31251c" text-anchor="end" font-size="25" font-weight="400">2025-12-17 — 2026-12-16</text>
   <rect x="108" y="532" width="19" height="19" fill="#e9dfc4" rx="3" />
   <rect x="108" y="556" width="19" height="19" fill="#e9dfc4" rx="3" />
   <rect x="108" y="580" width="19" height="19" fill="#e9dfc4" rx="3" />
@@ -389,13 +387,15 @@
   <rect x="708" y="844" width="19" height="19" fill="#854623" rx="3" />
   <rect x="732" y="700" width="19" height="19" fill="#b96e31" rx="3" />
   <rect x="732" y="724" width="19" height="19" fill="#854623" rx="3" />
+  <rect x="732" y="748" width="19" height="19" fill="#854623" rx="3" />
+  <rect x="732" y="772" width="19" height="19" fill="#e9dfc4" rx="3" />
   <text x="48" y="500" fill="#31251c" font-size="19" font-weight="400">周一</text>
   <text x="48" y="548" fill="#31251c" font-size="19" font-weight="400">周三</text>
   <text x="48" y="596" fill="#31251c" font-size="19" font-weight="400">周五</text>
   <text x="48" y="740" fill="#31251c" font-size="19" font-weight="400">周一</text>
   <text x="48" y="788" fill="#31251c" font-size="19" font-weight="400">周三</text>
   <text x="48" y="836" fill="#31251c" font-size="19" font-weight="400">周五</text>
-  <text x="48" y="913" fill="#31251c" font-size="25" font-weight="400">活跃 160 天   ·   单日最高 1187 次</text>
+  <text x="48" y="913" fill="#31251c" font-size="25" font-weight="400">活跃 161 天   ·   单日最高 1187 次</text>
   <text x="556" y="913" fill="#31251c" font-size="20" font-weight="400">少</text>
   <rect x="587" y="896" width="18" height="18" fill="#e9dfc4" rx="3" />
   <rect x="612" y="896" width="18" height="18" fill="#f3ca78" rx="3" />
@@ -418,23 +418,23 @@
   <rect x="550" y="1171" width="77.33333333333333" height="17" fill="#ff682c" rx="0" />
   <text x="716" y="1189" fill="#31251c" font-size="26" font-weight="700">48</text>
   <text x="48" y="1272" fill="#31251c" font-size="32" font-weight="700">近一年贡献构成</text>
-  <rect x="48" y="1298" width="548.6896551724138" height="16" fill="#c0531e" rx="0" />
+  <rect x="48" y="1298" width="551.3650793650794" height="16" fill="#c0531e" rx="0" />
   <rect x="48" y="1351" width="13" height="13" fill="#c0531e" rx="0" />
   <text x="70" y="1366" fill="#31251c" font-size="23" font-weight="400">代码提交</text>
-  <text x="202" y="1366" fill="#31251c" font-size="24" font-weight="700">2,584</text>
-  <rect x="596.6896551724138" y="1298" width="88.97096188747732" height="16" fill="#f19a39" rx="0" />
+  <text x="202" y="1366" fill="#31251c" font-size="24" font-weight="700">2,672</text>
+  <rect x="599.3650793650794" y="1298" width="86.66666666666667" height="16" fill="#f19a39" rx="0" />
   <rect x="399" y="1351" width="13" height="13" fill="#f19a39" rx="0" />
   <text x="421" y="1366" fill="#31251c" font-size="23" font-weight="400">代码审查</text>
-  <text x="553" y="1366" fill="#31251c" font-size="24" font-weight="700">419</text>
-  <rect x="685.6606170598911" y="1298" width="44.80399274047187" height="16" fill="#e8bf46" rx="0" />
+  <text x="553" y="1366" fill="#31251c" font-size="24" font-weight="700">420</text>
+  <rect x="686.031746031746" y="1298" width="44.15873015873016" height="16" fill="#e8bf46" rx="0" />
   <rect x="48" y="1398" width="13" height="13" fill="#e8bf46" rx="0" />
   <text x="70" y="1413" fill="#31251c" font-size="23" font-weight="400">发起 Issue</text>
-  <text x="202" y="1413" fill="#31251c" font-size="24" font-weight="700">211</text>
-  <rect x="730.464609800363" y="1298" width="15.07622504537205" height="16" fill="#92664b" rx="0" />
+  <text x="202" y="1413" fill="#31251c" font-size="24" font-weight="700">214</text>
+  <rect x="730.1904761904761" y="1298" width="15.476190476190476" height="16" fill="#92664b" rx="0" />
   <rect x="399" y="1398" width="13" height="13" fill="#92664b" rx="0" />
   <text x="421" y="1413" fill="#31251c" font-size="23" font-weight="400">发起 PR</text>
-  <text x="553" y="1413" fill="#31251c" font-size="24" font-weight="700">71</text>
-  <rect x="745.540834845735" y="1298" width="4.459165154264973" height="16" fill="#503b31" rx="0" />
+  <text x="553" y="1413" fill="#31251c" font-size="24" font-weight="700">75</text>
+  <rect x="745.6666666666666" y="1298" width="4.333333333333333" height="16" fill="#503b31" rx="0" />
   <rect x="48" y="1445" width="13" height="13" fill="#503b31" rx="0" />
   <text x="70" y="1460" fill="#31251c" font-size="23" font-weight="400">创建仓库</text>
   <text x="202" y="1460" fill="#31251c" font-size="24" font-weight="700">21</text>
